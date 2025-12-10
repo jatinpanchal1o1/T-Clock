@@ -5,7 +5,7 @@ export default function App() {
   const [weather, setWeather] = useState(null);
 
   const location = "London"; // change your city
-  const apiKey = "5c728cfd1ea14fc6ad3162608251012"; // get from https://www.weatherapi.com/
+  const apiKey = "5c728cfd1ea14fc6ad3162608251012"; // WeatherAPI key
 
   // Update clock every second
   useEffect(() => {
@@ -58,37 +58,40 @@ export default function App() {
     flexDirection: "column",
     transition: "background-color 0.5s linear",
     fontFamily: "monospace",
-    backdropFilter: "blur(10px)",
+    padding: "1rem",
+    boxSizing: "border-box",
   };
 
   const mirrorPanel = {
-    padding: "50px 100px",
-    borderRadius: "25px",
+    width: "90%",            // responsive width
+    maxWidth: "800px",       // max width for large screens
+    minWidth: "300px",       // min width for small screens
+    padding: "2rem",         // padding in rem for scaling
+    borderRadius: "2rem",
     background: "rgba(255,255,255,0.1)",
-    boxShadow: "0 0 60px rgba(0,0,0,0.6)",
-    border: "2px solid rgba(255,255,255,0.3)",
+    boxShadow: "0 0 5rem rgba(0,0,0,0.6)",
+    border: "0.2rem solid rgba(255,255,255,0.3)",
     textAlign: "center",
     color: "#fff",
     backdropFilter: "blur(8px)",
-    minWidth: "600px",
   };
 
   const clockStyle = {
-    fontSize: "140px",
+    fontSize: "10vw",       // responsive font size
     fontWeight: "bold",
-    textShadow: "0 0 20px rgba(255,255,255,0.7)",
-    marginBottom: "20px",
+    textShadow: "0 0 2vw rgba(255,255,255,0.7)",
+    marginBottom: "1rem",
   };
 
   const dateStyle = {
-    fontSize: "32px",
-    textShadow: "0 0 10px rgba(255,255,255,0.5)",
-    marginBottom: "10px",
+    fontSize: "3vw",       // responsive font size
+    textShadow: "0 0 0.5vw rgba(255,255,255,0.5)",
+    marginBottom: "0.5rem",
   };
 
   const weatherStyle = {
-    fontSize: "28px",
-    textShadow: "0 0 10px rgba(255,255,255,0.5)",
+    fontSize: "2.5vw",     // responsive font size
+    textShadow: "0 0 0.3vw rgba(255,255,255,0.5)",
   };
 
   return (
